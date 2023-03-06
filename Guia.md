@@ -1,4 +1,4 @@
-O que são os projetos do SouJunior Lab?
+## O que são os projetos do SouJunior Lab?
 
 Todos os produtos/projetos desenvolvidos no SouJunior Lab são idealizados e desenvolvidos por juninhos que se juntam em um ambiente multidisciplinar (@Product Manager @UX @Agilista @Data @DevOps @Quality Assurance @BackEnd @FrontEnd @Mobile) e vivenciam uma experiência bem próxima da vivenciada nas empresas, potencializado suas soft e hard skills e tornando mais palpável a primeira oportunidade na área; também é interessante para quem já está na área e quer desenvolver ainda mais skills. Existe espaço para atuação de mentores também, o que é bom para ambas as partes.
 
