@@ -41,5 +41,4 @@ Se seu projeto cumpriu os requisitos de promoção, mencione o cargo @Staff no c
 Projetos que não demonstraram atividade nos últimos 15 dias são movidos para este espaço;
 
 ### Lab Sea
-Projetos que estavam no Lab Crickets e não demonstraram atividade em 7 dias são movidos para este espaço, onde ocorrerá intervenção na tentativa de disponibilização do projeto a novos interessados através do fórum 🎣┃repescagem
-, sendo um sucesso o projeto é movido novamente para o espaço dos Stages, caso contrário o projeto é removido do espaço SouJunior após 7 dias nessa tentativa, totalizando 1 mês desde o início de inatividade no projeto.
+Projetos que estavam no Lab Crickets e não demonstraram atividade em 7 dias são movidos para este espaço, onde ocorrerá intervenção na tentativa de disponibilização do projeto a novos interessados através do fórum 🎣┃repescagem, sendo um sucesso o projeto é movido novamente para o espaço dos Stages, caso contrário o projeto é removido do espaço SouJunior após 7 dias nessa tentativa, totalizando 1 mês desde o início de inatividade no projeto.
