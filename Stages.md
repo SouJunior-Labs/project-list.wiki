@@ -1,8 +1,21 @@
 Quanto maior o nível do projeto, maior a prioridade do projeto para divulgação nas mídias SouJunior.
 
-Lab Stage 0: Projetos recém criados ou que ainda estão se organizando;
+## Lab Stage 0
+**Descrição**: Projetos recém criados ou que ainda estão se organizando.    
+**Requisitos** : 
+- Envio do formulario.
+- Pull Request para inclusão do projeto no github.
+**Beneficios**: 
+- Chat no SouJunior Lab - Discord.
+- Podem recrutar membros dentro do servidor.
 
-Lab Stage 1: Projetos que já se organizaram, escolheram tecnologias e uma licença open source, adicionaram a licença e o tópico "soujunior-lab" em todos os repositórios, e adicionaram a organização no GitHub na listagem de projetos ativos;
+## Lab Stage 1: 
+**Descrição**: Projetos que já se organizaram, escolheram tecnologias e uma licença open source, adicionaram a licença e o tópico "soujunior-lab" em todos os repositórios, e adicionaram a organização no GitHub na listagem de projetos ativos;
+**Requisitos** : 
+- Criação de organização do projeto no github.
+- Licença em todo os repositórios.
+- Tonico "soujunior-lab" em todos os repositórios.
+
 
 Lab Stage 2: Projetos que além dos itens do Stage 1, também já possuem uma identidade visual.
 
