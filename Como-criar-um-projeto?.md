@@ -19,5 +19,5 @@ Com seu projeto aceito, você receberá o cargo @Lab | Membro e terá acessos ao
 
 
 Veja também:
-* O canal #recrutamento-projetos ensina os próximos passos.
+* O canal #recrutamento-projetos ensina os próximos passos. https://github.com/SouJunior-Lab/project-list/wiki/Como-recrutar-para-o-meu-projeto%3F
 * como funcinam os Stages
