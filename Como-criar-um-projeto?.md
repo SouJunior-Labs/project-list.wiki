@@ -1,3 +1,4 @@
+### Passos:
 * Enviar esse formulário com dados completos. 
 * Marcar a @Staff no discord para validarmos os dados.
 * Enviar pull request no repositório com seus dados.
