@@ -10,15 +10,15 @@ Quadro de tarefas: https://github.com/orgs/SouJunior/projects/15
 
 ### Objetivos:
 - Criar um ecossistema que incentiva projetos dentro da comunidade do **SouJunior Lab**.
-- Guiar os Juniors para conseguir uma colocação de trabalho.
-- Promover eventos e links com parceiros.
+- Guiar os Juniors para conseguir uma experiência e conseguir novas oportunidades de trabalho.
+- Promover eventos e links com parceiros, para capacitar os Juniors.
 
 ### Metas: 
-- ter 5 projetos orientados pelo SouJunior Team.
+- ~~ter 5 projetos orientados pelo SouJunior Team.~~ Temos mais de 20 projetos.
 - 4 eventos por mês. (Ligados a Twitch)
 - Promover 2 projetos feitos dentro do SouJunior Lab.
-  - Caso o projeto se enquadre nos criterios do **SouJunior Projects** tera a opção de ser patrocinado, assim como os projetos que já existem.
-  - Caso o projeto não entre nos criterios, vamos incentivar com brindes, e divulgação nas rede sociais apenas.
+  - Caso o projeto se enquadre nos critérios do **SouJunior Projects** tera a opção de ser patrocinado, assim como os projetos que já existem.
+  - Caso o projeto não entre nos critérios, vamos incentivar com brindes, e divulgação nas rede sociais apenas.
 
 ## Jornada dos **Juniors**
 
@@ -39,7 +39,7 @@ Quadro de tarefas: https://github.com/orgs/SouJunior/projects/15
     5.1 Pode criar um projeto.
  6. Iniciar mentorando os projetos.
 
-# Como criar um projeto no SouJunior Lab
+## Como criar um projeto no SouJunior Lab
 
 ## PORQUE?
 * Treinar em um ambiente mais próximo do real.
