@@ -3,7 +3,7 @@
 ### Passos:
 * Enviar esse formulário com dados completos: https://forms.gle/9CwYZ3PNQ4hNPBR5A. 
 * Marcar a @Staff no discord para validarmos os dados.
-* Enviar pull request no repositório com os dados do projeto, .
+* Enviar pull request no repositório com os dados do projeto, https://github.com/SouJunior/soujunior-lab.
 
 Ao enviar o formulário e atualizar a listagem de projetos descrita no canal clipboard┃regras-projetos , você se torna o responsável pelo projeto. Este título significa apenas que você é a ponte entre o SouJunior Lab e o projeto, sendo responsável por transmitir as informações entre ambas as pontas, como por exemplo no caso de algum patrocinador procurar o SouJunior Lab solicitando contato com os integrantes do projeto.
 
