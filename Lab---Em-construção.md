@@ -44,13 +44,6 @@ Quadro de tarefas: https://github.com/orgs/SouJunior/projects/15
 ## PORQUE?
 * Treinar em um ambiente mais próximo do real.
 
-## Times
-
-* Tente encontrar pessoas com horários semelhantes ao seus.
-* Tente encontrar pessoas com habilidade diferentes da sua.
-* Tente encontrar um mentor para ajudar.
-* Tente encontrar alguém com habilidades de gerenciamento e liderança.
-
 ## Regras
 * Todos os repositórios do projeto devem possuir o tópico "SouJunior Lab" no GitHub;
 * Todos os repositórios devem ter uma licença open source;
