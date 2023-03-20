@@ -1,3 +1,5 @@
+![capa_cortado](https://user-images.githubusercontent.com/287287/226438281-dbd6f07a-2f38-4575-9d28-83dd0d509c36.jpg)
+
 ## Dicas
 * O papel do lider/Scrum master/Produto é essencial nessa função.
 *    Temos que ter em mente que projeto está sendo criado para um fim especifico.
