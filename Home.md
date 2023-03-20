@@ -6,7 +6,7 @@ Linkedin: https://www.linkedin.com/showcase/soujunior-lab/
 
 ## Porque mais um servidor no discord de programação? 
 Apesar de existirem muitos servidores voltados a tecnologia, a maioria é focada em duvidas, networking e cursos.  
-Nos teremos o diferencial de incentivar fortemente a criação de projetos reais, com equipe multidisciplinares, algo raro de ser visto, temos uma referencia no servidor Orange Juice, que tem patrocínio direto da FCamera.
+Nos teremos o diferencial de incentivar fortemente a criação de projetos reais, com equipe multidisciplinares, algo raro de ser visto.
 
 Quadro de tarefas: https://github.com/orgs/SouJunior/projects/15
 
