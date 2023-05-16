@@ -1,6 +1,6 @@
 ![](https://user-images.githubusercontent.com/287287/226438281-dbd6f07a-2f38-4575-9d28-83dd0d509c36.jpg)
 
-# Etapas de um projeto de software
+# As etapas de um desenvolvimento de produto
 
 Ter uma visão de como funcionam as etapas de um projeto de software é essencial caso se queira desenvolver um projeto em conjunto. Entretanto, as etapas de um projeto de software podem variar dependendo do método de desenvolvimento utilizado e das necessidades específicas do projeto. 
 
