@@ -12,3 +12,6 @@ Para o melhor convívio entre os membros da comunidade, você deve estar de acor
 **Inflações leves serão punidas com silenciamento no servidor e recorrência acarreta o banimento.**  
 **Inflações graves acarretam em ban imediato, sem perdão.**  
 **Uma vez banido não existe retorno.**
+
+
+[🔙 Voltar](https://github.com/SouJunior-Lab/project-list/wiki/Discord) | [🏠 Home](https://github.com/SouJunior-Lab/project-list/wiki)
