@@ -23,3 +23,5 @@ Pronto, com isso o membro é listado na organização do projeto no GitHub:
 ![image](https://user-images.githubusercontent.com/22007659/235517134-2f441e39-5dab-487a-b67f-50ea2c3293f3.png)
 
 Este processo é importante, pois é isso que comprova participação do membro no projeto, trazendo visibilidade.
+
+[🔙 Voltar](https://github.com/SouJunior-Lab/project-list/wiki/Projetos) | [🏠 Home](https://github.com/SouJunior-Lab/project-list/wiki)
