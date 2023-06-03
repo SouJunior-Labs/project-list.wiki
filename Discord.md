@@ -3,3 +3,5 @@
 ## Discord
 - [Regras](https://github.com/SouJunior-Lab/project-list/wiki/Regras-Discord)
 - [Fóruns](https://github.com/SouJunior-Lab/project-list/wiki/F%C3%B3runs)
+
+[🏠 Home](https://github.com/SouJunior-Lab/project-list/wiki)
