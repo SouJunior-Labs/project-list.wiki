@@ -5,3 +5,4 @@
 ## Tópicos
 - [Discord](https://github.com/SouJunior-Lab/project-list/wiki/Discord)
 - [Projetos](https://github.com/SouJunior-Lab/project-list/wiki/Projetos)
+- [SouJunior](https://github.com/SouJunior-Lab/project-list/wiki/SouJunior)
