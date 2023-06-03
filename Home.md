@@ -10,6 +10,7 @@
 
 ## [Projetos](https://github.com/SouJunior-Lab/project-list/wiki/Projetos)
 - [Como criar um projeto](https://github.com/SouJunior-Lab/project-list/wiki/Como-criar-um-projeto%3F)
+- [Como listar os membros do projeto](https://github.com/SouJunior-Lab/project-list/wiki/Como-listar-os-membros-do-projeto%3F)
 - [Como participar de um projeto](https://github.com/SouJunior-Lab/project-list/wiki/Como-participar-de-um-projeto%3F)
 - [Como recrutar para o meu projeto](https://github.com/SouJunior-Lab/project-list/wiki/Como-recrutar-para-o-meu-projeto%3F)
 - [Como ter sucesso no projeto](https://github.com/SouJunior-Lab/project-list/wiki/Como-ter-sucesso-no-projeto%3F)
