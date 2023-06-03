@@ -10,4 +10,5 @@
 
 ## [Projetos](https://github.com/SouJunior-Lab/project-list/wiki/Projetos)
 - [Como criar um projeto](https://github.com/SouJunior-Lab/project-list/wiki/Como-criar-um-projeto%3F)
+- [Como recrutar para o meu projeto](https://github.com/SouJunior-Lab/project-list/wiki/Como-recrutar-para-o-meu-projeto%3F)
 - [Como ter sucesso no projeto](https://github.com/SouJunior-Lab/project-list/wiki/Como-ter-sucesso-no-projeto%3F)
