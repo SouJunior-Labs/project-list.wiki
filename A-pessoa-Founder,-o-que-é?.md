@@ -1,7 +1,7 @@
 ![capa_cortado](https://user-images.githubusercontent.com/287287/226438281-dbd6f07a-2f38-4575-9d28-83dd0d509c36.jpg)
 
 ## Founder
-O Founder é a pessoa que lançou a ideia dentro do servidor e é visto como o maior representante do projeto, sendo ponte entre o SouJunior Lab e o projeto em todos os assuntos críticos, e responsável por transmitir as informações entre ambas as pontas.
+Founder é a pessoa que lançou a ideia dentro do servidor e é visto como o maior representante do projeto, sendo ponte entre o SouJunior Lab e o projeto em todos os assuntos críticos, e responsável por transmitir as informações entre ambas as pontas.
 
 ## Stakeholder
 Como o Founder geralmente é quem trouxe a ideia do projeto, ele acaba atuando também como stakeholder, sendo quem origina e valida o produto.
