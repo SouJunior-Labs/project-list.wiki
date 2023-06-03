@@ -13,7 +13,7 @@ A Staff do SouJunior Lab é segmentada em 4 cargos diferentes:
 - Boas noções do funcionamento do Discord;
 - Gostar de interagir com outras pessoas.
 
-### Atribuições
+### Funções
 - Responsável por fomentar discussões nos chats da área de interesse;
 - Recepção de novos membros no servidor;
 - Pode ajudar em dúvidas.
@@ -26,7 +26,7 @@ A Staff do SouJunior Lab é segmentada em 4 cargos diferentes:
 - Domínio do conteúdo dessa Wiki;
 - Conhecimento em GitHub Projects.
 
-### Atribuições:
+### Funções:
 - Garantir que todos os membros respeitem as regras do servidor;
 - Garantir que todos os fóruns tenham suas diretrizes respeitadas;
 - Garantir que posts em fóruns sejam fechados/trancados quando a discussão é concluída;
@@ -38,7 +38,7 @@ A Staff do SouJunior Lab é segmentada em 4 cargos diferentes:
 - Domínio de configurações do Discord;
 - Conhecimento em GitHub Projects.
 
-### Atribuições
+### Funções
 - Responsável por idealizar novos fluxos de categorias/canais no servidor e/ou melhoria nos já existentes;
 - Garantir que todos os membros tenham as permissões necessárias nos canais do servidor.
 
@@ -50,7 +50,7 @@ A Staff do SouJunior Lab é segmentada em 4 cargos diferentes:
 - Conhecimento em GitHub Projects;
 - Conhecimento em GitHub, em especial saber lidar com Pull Requests.
 
-### Atribuições:
+### Funções:
 - Fomentar novos projetos no servidor;
 - Responsável por acompanhar a saúde dos projetos;
 - Acolhimento e triagem de novos projetos até o seu lançamento;
