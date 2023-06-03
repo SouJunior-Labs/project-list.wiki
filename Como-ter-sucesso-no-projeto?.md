@@ -14,3 +14,5 @@
 * Tente encontrar pessoas com habilidade diferentes da sua;
 * Tente encontrar um mentor para ajudar;
 * Tente encontrar alguém com habilidades de gerenciamento e liderança.
+
+[🔙 Voltar](https://github.com/SouJunior-Lab/project-list/wiki/Projetos) | [🏠 Home](https://github.com/SouJunior-Lab/project-list/wiki)
