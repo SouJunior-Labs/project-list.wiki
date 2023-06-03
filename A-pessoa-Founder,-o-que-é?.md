@@ -11,3 +11,5 @@ Como o Founder geralmente é quem trouxe a ideia do projeto, ele acaba atuando t
 Na prática, a única diferença entre o Founder e os demais envolvidos no projeto, é que Founder atuará como stakeholder, podendo definir de fato o que quer e no caso de necessário algum contato com o SouJunior Lab, Founder faz a ponte.  
 Fora isso, Founder é um membro do projeto como todos os demais.  
 Lembrando que nós do SouJunior Lab estamos aqui para ajudar!
+
+[🔙 Voltar](https://github.com/SouJunior-Lab/project-list/wiki/Projetos) | [🏠 Home](https://github.com/SouJunior-Lab/project-list/wiki)
