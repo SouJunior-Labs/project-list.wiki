@@ -36,5 +36,11 @@ Quanto maior o stage do projeto, maior a prioridade do projeto para divulgação
 - Possibilidade de mover o projeto para o SouJunior Projects;
 - Ajuda com infraestrutura para lançamento do projeto.
 
+## Como visualizar o stage atual do projeto?
+Usamos o padrão abreviado seguido do número do Stage no canal do projeto.  
+Exemplo:  
+`s01-projeto-de-exemplo`  
+O exemplo acima significa que o projeto está no Stage 01.
+
 ## Como evoluir o stage do projeto?
 Se seu projeto cumpriu os requisitos de promoção, mencione o cargo **@Projects Guardian** no canal de texto do projeto e informe isso para que o projeto possa ser movido ao novo stage.
