@@ -11,13 +11,14 @@
 
 ### Registro
 
-Para registrar seu projeto no SouJunior Lab, é necessário prencher todos os campos de forma detalhada [deste formulário](https://forms.gle/9CwYZ3PNQ4hNPBR5A).
+Para registrar seu projeto no SouJunior Lab, é necessário preencher todos os campos de forma detalhada [deste formulário](https://forms.gle/9CwYZ3PNQ4hNPBR5A).
 
 ### Validação do projeto
 
-Com o [registro](#Registro) concluído você recebe o cargo **@Lab | Responsável Recrutamento** que o permite criar posts no fórum de recrutamento, onde é possível recrutar membros para o projeto.
+Com o [registro](#Registro) concluído você recebe o cargo **@Projetos | Responsável Recrutamento** que o permite criar posts no fórum [🧲┃recrutamento](https://github.com/SouJunior-Lab/project-list/wiki/%F0%9F%A7%B2%E2%94%83recrutamento), onde é possível recrutar membros para o projeto.
 
-Encontrado os membros, é necessário enviar o projeto para a [lista de projetos ativos no GitHub](https://github.com/SouJunior-Lab/project-list) através de fork e Pull Request. Caso não tenha conhecimento sobre como fazer isso, procure alguém com o cargo **@Projects Guardian**.
+Encontrado os membros, é necessário enviar o projeto para a [lista de projetos ativos no GitHub](https://github.com/SouJunior-Lab/project-list) através de fork e Pull Request.  
+Caso não tenha conhecimento sobre como fazer isso, procure alguém com o cargo **@Projects Guardian**.
 
 Em seguida é validado se o projeto, no momento de sua criação:
 1. Cumpre todas as [regras dos projetos](#Regras-dos-projetos);
@@ -43,7 +44,4 @@ Quando você tem uma ideia, mas não tem certeza se ela é viável, quais áreas
 Existem casos em que não temos ideia, mesmo tendo vontade. Para esses casos existe o fórum [💡┃depósito-de-ideias](https://github.com/SouJunior-Lab/project-list/wiki/04.-Depositos-de-ideias), onde são listadas ideias que podem ser transformadas em projetos, além de também servir para amadurecer aquele insight que você teve antes de criar de fato o projeto.
 Mais detalhes dentro do servidor.
 
-Veja também:
-* [O que é o Founder](https://github.com/SouJunior-Lab/project-list/wiki/10.-O-que-%C3%A9-o-%22Founder%22%3F)
-* [Como recrutar para o meu Projeto](https://github.com/SouJunior-Lab/project-list/wiki/05.-Como-recrutar-para-o-meu-projeto%3F)
-* [Como funcionam os Stages](https://github.com/SouJunior-Lab/project-list/wiki/08.-Como-funcionam-os-Stages%3F)
+[🔙 Voltar](https://github.com/SouJunior-Lab/project-list/wiki/Projetos) | [🏠 Home](https://github.com/SouJunior-Lab/project-list/wiki)
