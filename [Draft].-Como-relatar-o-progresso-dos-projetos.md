@@ -10,7 +10,7 @@ Todos os projetos devem fornecer um relatório de progresso semanalmente nos can
 
 ## Mudança de Stage
 
-Caso um projeto atinja os parâmetros necessários para subir de Stage, essa informação deve ser incluída no relatório de progresso semanal. A atualização será feita na página dos Stages. Para mais informações sobre os Stages, clique [aqui](https://github.com/SouJunior-Lab/project-list/wiki/08.-Como-funcionam-os-Stages%3F).
+Caso um projeto atinja os parâmetros necessários para subir de Stage, essa informação deve ser incluída no relatório de progresso semanal. Para mais informações sobre os Stages, clique [aqui](https://github.com/SouJunior-Lab/project-list/wiki/08.-Como-funcionam-os-Stages%3F).
 
 ## Alterações nos Membros
 
