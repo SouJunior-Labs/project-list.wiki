@@ -1,6 +1,6 @@
 ![](https://user-images.githubusercontent.com/287287/226438281-dbd6f07a-2f38-4575-9d28-83dd0d509c36.jpg)
 
-# As etapas de um desenvolvimento de produto
+# As etapas de um projeto de software.
 
 Ter uma visão de como funcionam as etapas de um projeto de software é essencial caso se queira desenvolver um projeto em conjunto. Entretanto, as etapas de um projeto de software podem variar dependendo do método de desenvolvimento utilizado e das necessidades específicas do projeto. 
 
@@ -27,6 +27,6 @@ A equipe de desenvolvimento faz a manutenção do software, corrigindo problemas
 Essas etapas do desenvolvimento de software são flexíveis e podem se adaptar a diferentes metodologias, projetos e equipes. Cada função desempenha um papel importante no processo, contribuindo para a criação de um software de qualidade, centrado no usuário e entregue de forma eficiente.
 
 #### Veja também:
-- Papéis de cada área
+- [Papéis de cada área](https://github.com/SouJunior-Lab/project-list/wiki/Draft.-Descrevendo-os-pap%C3%A9is-de-cada-uma-das-%C3%A1reas-presentes-durante-um-projeto-de-software.)
 - [Como listar os membros do projeto](https://github.com/SouJunior-Lab/project-list/wiki/07.-Como-listar-os-membros-do-projeto%3F)
 - [Como participar de um projeto](https://github.com/SouJunior-Lab/project-list/wiki/06.-Como-participar-de-um-projeto%3F)
