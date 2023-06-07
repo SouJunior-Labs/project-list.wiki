@@ -8,6 +8,6 @@
 - [Como participar de um projeto](https://github.com/SouJunior-Lab/project-list/wiki/Como-participar-de-um-projeto%3F)
 - [Como recrutar para o meu projeto](https://github.com/SouJunior-Lab/project-list/wiki/Como-recrutar-para-o-meu-projeto%3F)
 - [Como ter sucesso no projeto](https://github.com/SouJunior-Lab/project-list/wiki/Como-ter-sucesso-no-projeto%3F)
-- [Como relatar o progresso dos projetos](https://github.com/SouJunior-Lab/project-list/wiki/%5BDraft%5D.-Como-relatar-o-progresso-dos-projetos)
+- [Progresso dos projetos](https://github.com/SouJunior-Lab/project-list/wiki/Progresso-dos-projetos)
 
 [🏠 Home](https://github.com/SouJunior-Lab/project-list/wiki)
