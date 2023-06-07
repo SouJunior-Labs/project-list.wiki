@@ -29,3 +29,6 @@ Projetos que deixarem de relatar seu progresso por um **período mínimo de duas
 Em caso de dúvidas ou para obter mais informações, entre em contato com os **@Projects Guardian.**
 
 Exemplo de relatório semanal disponível no canal PROJETOS | WEEKLY - exemplo-weekly.
+
+
+[🔙 Voltar](https://github.com/SouJunior-Lab/project-list/wiki/Projetos) | [🏠 Home](https://github.com/SouJunior-Lab/project-list/wiki)
