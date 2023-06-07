@@ -2,7 +2,7 @@
 
 ## Progresso dos Projetos
 
-O acompanhamento regular do progresso dos projetos é essencial para garantir a colaboração efetiva entre os membros do SouJuniorLabs. Além disso, ajuda a identificar problemas, oferecer suporte adequado e celebrar as conquistas alcançadas.
+O acompanhamento regular do progresso dos projetos é essencial para garantir a colaboração efetiva entre os membros do SouJuniorLabs e a Staff. Além disso, ajuda a identificar problemas, oferecer suporte adequado e celebrar as conquistas alcançadas.
 
 ## Relatório Semanal
 
