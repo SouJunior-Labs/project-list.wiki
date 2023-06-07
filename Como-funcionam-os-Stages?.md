@@ -43,6 +43,7 @@ Exemplo:
 O exemplo acima significa que o projeto está no Stage 01.
 
 ## Como evoluir o stage do projeto?
-Se seu projeto cumpriu os requisitos de promoção, mencione o cargo **@Projects Guardian** no canal de texto do projeto e informe isso para que o projeto possa ser movido ao novo stage.
+
+Caso o seu projeto tenha atendido aos requisitos necessários para a promoção, por favor, mencione o cargo **@Projects Guardian** no canal de texto específico do projeto. Além disso, informe essa conquista para que o projeto possa ser movido para a nova etapa. Por fim, não se esqueça de incluir a atualização de estágio durante o [relatório semanal](https://github.com/SouJunior-Lab/project-list/wiki/%5BDraft%5D.-Como-relatar-o-progresso-dos-projetos).
 
 [🔙 Voltar](https://github.com/SouJunior-Lab/project-list/wiki/Projetos) | [🏠 Home](https://github.com/SouJunior-Lab/project-list/wiki)
