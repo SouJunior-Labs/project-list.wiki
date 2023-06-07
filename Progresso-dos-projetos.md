@@ -1,7 +1,7 @@
 ![capa_cortado](https://user-images.githubusercontent.com/287287/226438281-dbd6f07a-2f38-4575-9d28-83dd0d509c36.jpg)
 
 ## Vínculo entre SouJunior Labs e os projetos
-SouJunior Labs é a frente do SouJunior que visa fomentar projetos open source, permitindo que profissionais em formação possam ter espaço para evoluir suas skills, permitindo que muitas startups possam nascer, pois se compromete em ajudar na divulgação do produto e visibilidade dos membros através dos [Stages](https://github.com/SouJunior-Lab/project-list/wiki/Como-funcionam-os-Stages%3F).
+SouJunior Labs é a frente do SouJunior que visa fomentar projetos open source, permitindo que profissionais em formação possam ter espaço para evoluir suas skills, permitindo que muitas startups possam nascer, pois se compromete em ajudar na divulgação do produto e visibilidade dos membros através dos [Stages](https://github.com/SouJunior-Lab/project-list/wiki/Como-funcionam-os-Stages%3F).  
 Para que seja possível fornecer essa ajuda, precisamos acompanhar o progresso dos projetos, para poder saber as dores, possibilitando que possamos ajudar, além de desativar projetos que infelizmente não vingaram, quando necessário.
 
 ## Progresso dos projetos
