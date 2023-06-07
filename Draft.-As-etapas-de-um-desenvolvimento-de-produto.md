@@ -4,25 +4,27 @@
 
 Ter uma visão de como funcionam as etapas de um projeto de software é essencial caso se queira desenvolver um projeto em conjunto. Entretanto, as etapas de um projeto de software podem variar dependendo do método de desenvolvimento utilizado e das necessidades específicas do projeto. 
 
-De maneira geral, podemos descrever as seguintes etapas:
+## De maneira geral, podemos descrever as seguintes etapas:
 
-### 1.  Etapa de Planejamento
-O PM trabalha para entender as necessidades do cliente e definir os objetivos e requisitos do projeto. O Agilista ajuda a equipe a definir o escopo e o backlog do projeto. A equipe de UI Design e UX Research trabalha para entender as necessidades do usuário final. O Desenvolvedor Frontend e Backend ajudam a definir a arquitetura do sistema e os requisitos técnicos necessários para construir o software.
+1. ### Descoberta e Planejamento
+Nesta etapa, o Product Manager define a visão e os objetivos estratégicos do produto. O UX Researcher conduz pesquisas e análises de usuário para compreender suas necessidades e expectativas. O Agile Coach e o Agile Master auxiliam na definição do escopo do projeto e selecionam a metodologia ágil apropriada. O Product Owner é responsável por definir e priorizar os requisitos do produto.
 
-### 2. Design do projeto
-A equipe de UI Design cria a interface do usuário do software, enquanto a equipe de UX Writing trabalha na redação dos textos e conteúdos do software. O UX Researcher ajuda a definir a usabilidade do software e como ele será utilizado pelos usuários. O Desenvolvedor Frontend e Backend trabalham juntos para definir a arquitetura do sistema e garantir que o software seja desenvolvido de maneira eficiente.
+2. ### Design e Prototipagem
+A equipe de UI Design cria protótipos e designs de interfaces atraentes e intuitivas, garantindo a usabilidade e a estética visual. O UX Writer desenvolve conteúdo claro, conciso e orientado ao usuário para as interfaces e produtos digitais.
 
-### 3. Etapa de Desenvolvimento
-O Desenvolvedor Frontend e Backend escrevem o código do software. O PM e o Agilista trabalham juntos para garantir que o projeto esteja dentro do prazo e do orçamento definidos. A equipe de QA realiza testes para garantir que o software atenda aos requisitos definidos na fase de planejamento.
+3. ### Desenvolvimento
+O Backend Developer assume a responsabilidade pela criação e manutenção da lógica e infraestrutura do lado do servidor. O Frontend Developer implementa a interface do usuário, transformando o design e o conteúdo em código funcional.
 
-### 4.  Fase de teste
-A equipe de QA realiza testes para garantir que o software esteja funcionando corretamente. O PM e o Agilista ajudam a priorizar e gerenciar os problemas encontrados. O Desenvolvedor Frontend e Backend trabalham para corrigir quaisquer problemas que sejam encontrados.
+4. ### Testes e Qualidade
+A equipe de desenvolvimento realiza testes para garantir a qualidade do software, seguindo os requisitos definidos. O Scrum Master, Agile Coach e Agile Master fornecem suporte na aplicação de práticas ágeis, como integração contínua e testes automatizados.
 
-### 5.  Implantação
-O software é implantado e disponibilizado para os usuários finais. O PM e o Agilista ajudam a gerenciar a implantação e a garantir que o software esteja funcionando corretamente. A equipe de QA realiza testes finais antes da implantação para garantir que o software esteja pronto para uso.
+5. ### Implantação e Entrega
+O Product Owner define as prioridades e o cronograma de lançamento do produto. O Agile Coach e o Agile Master garantem uma entrega eficiente e alinhada aos objetivos do projeto.
 
-### 6.  Manutenção
-Aqui, a equipe de Desenvolvimento faz a manutenção do software. O PM e o Agilista ajudam a gerenciar a manutenção e a garantir que quaisquer problemas sejam resolvidos de forma eficiente. A equipe de UX Research continua monitorando a usabilidade do software e a fornecer feedback para a equipe de desenvolvimento para melhorias contínuas.
+6. ### Manutenção e Melhoria Contínua
+A equipe de desenvolvimento faz a manutenção do software, corrigindo problemas e implementando melhorias. O Scrum Master, Agile Coach e Agile Master orientam a equipe na aplicação contínua das práticas ágeis e na busca pela excelência do produto.
+
+Essas etapas do desenvolvimento de software são flexíveis e podem se adaptar a diferentes metodologias, projetos e equipes. Cada função desempenha um papel importante no processo, contribuindo para a criação de um software de qualidade, centrado no usuário e entregue de forma eficiente.
 
 #### Veja também:
 - Papéis de cada área
