@@ -12,6 +12,8 @@ Nessa categoria, existe o canal de exemplo **📆-exemplo-weekly** que exemplifi
 - Mudança de Stage, caso exista, seguido do link que comprova que um novo requisito foi alcançado;
 - Andamento de cada área do projeto, de forma resumida.
 
+**Observação: O envio deve ser realizado por um único membro do projeto**.  
+
 Quando um projeto não envia atualizações de seu projeto, entendemos...
 - Se faz uma semana desde a última atualização, os membros da Staff com o cargo **@Projects Guardian** podem procurar Founder e/ou membros do projeto para entender a situação, salvo nos casos de na atualização anterior ter sido avisado dessa ausência;
 - Se a última atualização ocorreu há duas semanas ou mais e não houve retorno de Founder e/ou membros, entendemos que houve desistência e prosseguimos com a exclusão do projeto do SouJunior Labs.
