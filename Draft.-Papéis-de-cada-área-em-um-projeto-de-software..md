@@ -27,6 +27,18 @@
 * Transforma o design da interface em código, utilizando linguagens como HTML, CSS e JavaScript.
 * Foca em proporcionar uma experiência fluida e responsiva para os usuários, trabalhando em estreita colaboração com os UI Designers.
 
+### Mobile Developer
+
+* Desenvolver aplicativos móveis para plataformas como Android e iOS.
+* Escrever código limpo e eficiente para garantir a funcionalidade e o desempenho dos aplicativos.
+* Colaborar com equipes de design e qualidade para criar experiências de usuário intuitivas e sem erros.
+
+### DevSecOps:
+
+* Integra as práticas de desenvolvimento de software, segurança e operações para garantir a entrega contínua e segura de aplicativos.
+* Automatiza processos de segurança e compliance, como testes de penetração e monitoramento de ameaças.
+* Colabora com equipes de desenvolvimento e operações para garantir a segurança e estabilidade do ambiente de produção.
+
 ### Quality Assurance (QA)
 * Responsável por garantir a qualidade do software ao longo do processo de desenvolvimento.
 * Realiza testes funcionais e de desempenho para identificar problemas e garantir que o software atenda aos requisitos definidos.
@@ -50,6 +62,12 @@
 * Remove impedimentos e obstáculos que possam afetar o progresso da equipe.
 * Ajuda a equipe a alcançar seus objetivos, promovendo a colaboração e a melhoria contínua.
 
+### Business Analyst:
+
+* Analisa processos de negócios e identifica oportunidades de melhoria e eficiência.
+* Coleta e documenta requisitos de negócios para desenvolvimento de sistemas e soluções tecnológicas.
+* Colabora com equipes técnicas e de negócios para traduzir requisitos em soluções viáveis e eficazes.
+
 ### Product Manager
 * Responsável por definir a visão, a estratégia e as metas do produto.
 * Identifica as necessidades dos usuários e do mercado, e define os requisitos do produto.
@@ -61,5 +79,35 @@
 * Colabora com o Product Manager para definir e priorizar as funcionalidades do produto.
 * Trabalha em conjunto com a equipe de desenvolvimento para garantir a entrega de valor ao longo do desenvolvimento.
 * Fornece feedback contínuo e valida as entregas do produto.
+
+### Data Analyst
+
+* Coleta, organiza e analisa dados para identificar padrões, tendências e insights relevantes.
+* Cria relatórios e visualizações de dados para comunicar informações de maneira clara e eficaz.
+* Colabora com equipes de negócios para tomar decisões informadas com base em análise de dados.
+
+### Data Engineer
+
+* Projetar e construir pipelines de dados para coletar, transformar e armazenar grandes volumes de dados.
+* Desenvolver e manter infraestrutura de dados, como bancos de dados, data lakes e sistemas de processamento distribuído.
+* Garantir a qualidade e a integridade dos dados, implementando práticas de governança de dados e segurança.
+
+### Data Scientist
+
+* Aplicar algoritmos e modelos estatísticos para resolver problemas complexos e extrair insights dos dados.
+* Realizar análises preditivas e de aprendizado de máquina para fazer previsões e tomar decisões orientadas por dados.
+* Comunicar resultados e insights por meio de visualizações de dados e relatórios para orientar as estratégias de negócios.
+
+### Infrastructure as Code
+
+* Implementa e gerencia a infraestrutura de TI por meio de código, utilizando ferramentas como Terraform ou CloudFormation.
+* Automatiza o provisionamento de recursos, como servidores, redes e armazenamento, para garantir a consistência e escalabilidade da infraestrutura.
+* Permite a reprodução fácil e rápida do ambiente de infraestrutura, facilitando a implantação e o gerenciamento de sistemas.
+
+### Site Reliability Engineer
+
+* Garante a confiabilidade e o desempenho dos sistemas de software, mantendo a disponibilidade e a estabilidade dos serviços.
+* Monitora e soluciona problemas de infraestrutura, como falhas de rede, escalabilidade e desempenho.
+* Automatiza processos de implantação e operações para melhorar a eficiência e a confiabilidade dos sistemas.
 
 Esses são apenas resumos das funções, e é importante notar que as responsabilidades podem variar dependendo do contexto e das necessidades da equipe e da organização em questão.
