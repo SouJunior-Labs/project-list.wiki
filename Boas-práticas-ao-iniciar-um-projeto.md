@@ -1,9 +1,7 @@
-![capa](https://user-images.githubusercontent.com/287287/226438281-dbd6f07a-2f38-4575-9d28-83dd0d509c36.jpg)
+![banner-sjl](https://github.com/SouJunior-Lab/project-list/assets/22007659/b6e99f39-3fbf-48e4-bbd4-a03880b1e77f)
 
-
-Criamos algumas sugestões de boas práticas para iniciar um projeto. Essas boas práticas visam garantir uma definição clara do projeto, uma comunicação eficiente, uma equipe motivada e unida, a resolução de conflitos, a busca por orientações e o compartilhamento de atualizações sobre o projeto. 
-
-# Dicas
+# Boas práticas ao iniciar um projeto
+Criamos algumas sugestões de boas práticas para iniciar um projeto. Essas boas práticas visam garantir uma definição clara do projeto, uma comunicação eficiente, uma equipe motivada e unida, a resolução de conflitos, a busca por orientações e o compartilhamento de atualizações sobre o projeto:
 
 * Defina de forma clara, prática e simples o escopo do projeto:
 > Descreva de forma precisa e concisa o objetivo e as limitações do projeto, especifique as entregas esperadas e os requisitos essenciais e estabeleça os critérios de sucesso e as métricas de avaliação. 
