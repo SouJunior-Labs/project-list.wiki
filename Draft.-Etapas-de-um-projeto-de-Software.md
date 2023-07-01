@@ -1,4 +1,4 @@
-![](https://user-images.githubusercontent.com/287287/226438281-dbd6f07a-2f38-4575-9d28-83dd0d509c36.jpg)
+![banner-sjl](https://github.com/SouJunior-Lab/project-list/assets/22007659/b6e99f39-3fbf-48e4-bbd4-a03880b1e77f)
 
 # As etapas de um projeto de software
 
