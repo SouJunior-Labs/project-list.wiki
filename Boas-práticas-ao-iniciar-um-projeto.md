@@ -38,3 +38,5 @@ Criamos algumas sugestões de boas práticas para iniciar um projeto. Essas boas
 
 * Mantenha todos os membros da equipe atualizados sobre a evolução do projeto.
 > Estabeleça canais de comunicação para compartilhar regularmnte as atualizações do projeto, documente os marcos alcançados, as metas atingidas e quaisquer mudanças significativas, utilize ferramentas de acompanhamento do progresso do projeto para manter todos informados e engajados. 
+
+[🔙 Voltar](https://github.com/SouJunior-Lab/project-list/wiki/Projetos) | [🏠 Home](https://github.com/SouJunior-Lab/project-list/wiki)
