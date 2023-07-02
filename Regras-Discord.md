@@ -1,3 +1,5 @@
+![banner-sjl](https://github.com/SouJunior-Lab/project-list/assets/22007659/b6e99f39-3fbf-48e4-bbd4-a03880b1e77f)
+
 Para o melhor convívio entre os membros da comunidade, você deve estar de acordo com as regras descritas abaixo:  
 
 **REGRAS**:  
@@ -6,7 +8,7 @@ Para o melhor convívio entre os membros da comunidade, você deve estar de acor
 3. Respeitem o assunto de cada canal e evite barulhos/sons altos nos canais de voz; 
 4. Assuntos que fogem da área da tecnologia são proibidos, como: política, futebol, religião;
 5. A divulgação de links duvidosos com potencial ameaça à comunidade será punida com banimento;
-6. Caso tenha alguma denúncia, envie no fórum [🚨┃denúncias](https://discord.com/channels/759176734460346423/1066672759482105876) ou privado de um membro da Staff (com prints ou vídeos se possível);
+6. Caso tenha alguma denúncia, chame um **@Moderator** no privado, enviado vídeo/imagens do ocorrido;
 7. Não fique marcando cargos ou pessoas desnecessariamente.
 
 **Inflações leves serão punidas com silenciamento no servidor e recorrência acarreta o banimento.**  
