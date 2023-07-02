@@ -1,7 +1,7 @@
 ![capa_cortado](https://user-images.githubusercontent.com/287287/226438281-dbd6f07a-2f38-4575-9d28-83dd0d509c36.jpg)
 
 ## Regras dos projetos:
-1. Todos os repositórios do projeto no GitHub devem possuir o tópico "soujunior-lab";
+1. Todos os repositórios do projeto no GitHub devem possuir o tópico "soujunior-labs";
 2. Todos os repositórios do projeto no GitHub devem possuir uma licença open source;
 3. Pelo menos 2 membros ativos, para ser considerado uma equipe;
 4. O objetivo do projeto precisa ser claro e possível de ser executado, nada de construir foguetes imaginários.
