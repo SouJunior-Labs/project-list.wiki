@@ -10,10 +10,10 @@
 Para registrar seu projeto no SouJunior Lab, é necessário preencher todos os campos de forma detalhada [deste formulário](https://forms.gle/9CwYZ3PNQ4hNPBR5A).
 
 ## Recrutamento
-É possível usar o fórum [🧲┃recrutamento](https://github.com/SouJunior-Lab/project-list/wiki/%F0%9F%A7%B2%E2%94%83recrutamento) para recrutar membros para o projeto.
+É possível usar o fórum [🧲┃recrutamento](https://github.com/SouJunior-Labs/project-list/wiki/%F0%9F%A7%B2%E2%94%83recrutamento) para recrutar membros para o projeto.
 
 ## Listando o projeto
-Encontrado os membros, é necessário enviar o projeto para a [lista de projetos ativos no GitHub](https://github.com/SouJunior-Lab/project-list) através de fork e Pull Request.  
+Encontrado os membros, é necessário enviar o projeto para a [lista de projetos ativos no GitHub](https://github.com/SouJunior-Labs/project-list) através de fork e Pull Request.  
 Caso não tenha conhecimento sobre como fazer isso, procure alguém com o cargo **@Projects Guardian**.
 
 ## Validação
@@ -25,6 +25,6 @@ Caso não tenha conhecimento sobre como fazer isso, procure alguém com o cargo 
 5. Todos os membros compartilham uma disponibilidade de horário;
 6. Nenhum dos membros está em mais de 2 projetos simultâneos, sendo contabilizado o projeto que está sendo validado.
 
-Caso cumpra todos os requisitos, o Pull Request é aprovado e o projeto aceito, começando a fazer parte dos [Stages](https://github.com/SouJunior-Lab/project-list/wiki/Como-funcionam-os-Stages%3F).
+Caso cumpra todos os requisitos, o Pull Request é aprovado e o projeto aceito, começando a fazer parte dos [Stages](https://github.com/SouJunior-Labs/project-list/wiki/Como-funcionam-os-Stages%3F).
 
-[🔙 Voltar](https://github.com/SouJunior-Lab/project-list/wiki/Projetos) | [🏠 Home](https://github.com/SouJunior-Lab/project-list/wiki)
+[🔙 Voltar](https://github.com/SouJunior-Labs/project-list/wiki/Projetos) | [🏠 Home](https://github.com/SouJunior-Labs/project-list/wiki)
