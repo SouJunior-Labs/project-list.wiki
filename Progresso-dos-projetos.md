@@ -16,6 +16,6 @@ Nessa categoria, existe o canal de exemplo **📆-exemplo-weekly** que exemplifi
 
 Quando um projeto não envia atualizações de seu projeto, entendemos...
 - Se faz uma semana desde a última atualização, os membros da Staff com o cargo **@Projects Guardian** podem procurar Founder e/ou membros do projeto para entender a situação, salvo nos casos de na atualização anterior ter sido avisado dessa ausência;
-- Se a última atualização ocorreu há duas semanas ou mais e não houve retorno de Founder e/ou membros, entendemos que houve desistência e prosseguimos com a exclusão do projeto do SouJunior Labs.
+- Se a última atualização ocorreu há duas semanas ou mais e não houve retorno de Founder e/ou membros, entendemos que houve desistência e prosseguimos com a desativação do projeto do SouJunior Labs, nesse caso será necessário entrar em contato ? para reativar o projeto.
 
 [🔙 Voltar](https://github.com/SouJunior-Lab/project-list/wiki/Projetos) | [🏠 Home](https://github.com/SouJunior-Lab/project-list/wiki)
