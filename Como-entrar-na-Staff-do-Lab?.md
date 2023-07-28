@@ -1,48 +1,8 @@
-![capa_cortado](https://user-images.githubusercontent.com/287287/226438281-dbd6f07a-2f38-4575-9d28-83dd0d509c36.jpg)
-
+![banner-sjl](https://github.com/SouJunior-Lab/project-list/assets/22007659/b6e99f39-3fbf-48e4-bbd4-a03880b1e77f)
 ## Cargos
-A Staff do SouJunior Lab é segmentada em 4 cargos diferentes:
-- Guardian;
-- Moderator;
-- Editor Discord;
-- Projects Guardian.
+A Staff do SouJunior Labs é composta por 2 cargos diferentes, sendo eles *Guardian* e *Moderator*.
 
 ## Guardian
-### Requisitos:
-- Disponibilidade de no mínimo 5 horas semanais;
-- Boas noções do funcionamento do Discord;
-- Gostar de interagir com outras pessoas.
-
-### Funções
-- Responsável por fomentar discussões nos chats da área de interesse;
-- Recepção de novos membros no servidor;
-- Pode ajudar em dúvidas.
-
-## Moderator
-### Requisitos:
-- Disponibilidade de no mínimo 5 horas semanais;
-- Bom entendimento sobre Discord;
-- Pleno conhecimento das regras do servidor;
-- Domínio do conteúdo dessa Wiki;
-- Conhecimento em GitHub Projects.
-
-### Funções:
-- Garantir que todos os membros respeitem as regras do servidor;
-- Garantir que todos os fóruns tenham suas diretrizes respeitadas;
-- Garantir que posts em fóruns sejam fechados/trancados quando a discussão é concluída;
-- Ficar sempre de olho nas sugestões enviadas para o servidor.
-
-## Editor Discord
-### Requisitos
-- Disponibilidade de no mínimo 5 horas semanais;
-- Domínio de configurações do Discord;
-- Conhecimento em GitHub Projects.
-
-### Funções
-- Responsável por idealizar novos fluxos de categorias/canais no servidor e/ou melhoria nos já existentes;
-- Garantir que todos os membros tenham as permissões necessárias nos canais do servidor.
-
-## Projects Guardian
 ### Requisitos:
 - Disponibilidade de no mínimo 5 horas semanais;
 - Bom entendimento sobre Discord;
@@ -59,16 +19,29 @@ A Staff do SouJunior Lab é segmentada em 4 cargos diferentes:
 - Responsável por conceder/remover acesso dos membros ao projeto quando solicitado pelo Founder;
 - Exclusão de projetos inativos quando não possível outra abordagem.
 
+## Moderator
+### Requisitos:
+- Disponibilidade de no mínimo 5 horas semanais;
+- Bom entendimento sobre Discord;
+- Pleno conhecimento das regras do servidor;
+- Domínio do conteúdo dessa Wiki;
+- Conhecimento em GitHub Projects.
+
+### Funções:
+- Garantir que todos os membros respeitem as regras do servidor;
+- Garantir que todos os fóruns tenham suas diretrizes respeitadas;
+- Garantir que posts em fóruns sejam fechados/trancados quando a discussão é concluída;
+- Ficar sempre de olho nas sugestões enviadas para o servidor.
 
 ## Benefícios
 * Networking;
 * Sabe primeiro da novidades;
 * Preferência nas indicações de vagas;
-* Pode colocar no LinkedIn que faz trabalho voluntario junto com a SouJunior.
+* Pode colocar no LinkedIn que faz trabalho voluntario junto com o SouJunior.
 
 
 ## Tem interesse?
 
-* Chame o Dan no Discord do SouJunior Lab
+* Chame o *Dan* no Discord do SouJunior Labs.
 
 [🔙 Voltar](https://github.com/SouJunior-Lab/project-list/wiki/Discord) | [🏠 Home](https://github.com/SouJunior-Lab/project-list/wiki)
