@@ -17,7 +17,7 @@ A Staff do SouJunior Labs é composta por 2 cargos diferentes, sendo eles *Guard
 - Remoção de impeditivos que possam surgir nos projetos;
 - Responsável por realizar as subidas de Stages dos projetos quando atingido os parâmetros necessários;
 - Responsável por conceder/remover acesso dos membros ao projeto quando solicitado pelo Founder;
-- Exclusão de projetos inativos quando não possível outra abordagem.
+- Desativação de projetos inativos quando não possível outra abordagem.
 
 ## Moderator
 ### Requisitos:
