@@ -1,4 +1,5 @@
 Scrum Master
+
 É responsável por promover e apoiar a implementação eficaz do Scrum em uma equipe ágil. Seu objetivo principal é facilitar o processo e ajudar a equipe a alcançar suas metas, removendo obstáculos e garantindo que o Scrum seja adequadamente compreendido e seguido. O Scrum Master tem que ser um facilitador, defensor do Scrum, tem que remover obstáculos, proteger a equipe, monitorar os processos e promover melhoria continua.
 
 Agile Master
