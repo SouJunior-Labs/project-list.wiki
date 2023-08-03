@@ -19,7 +19,7 @@ Quando um projeto não envia atualizações no formato de Weekly, entendemos que
 - Se a última atualização ocorreu há duas semanas ou mais e não houve retorno de Founder e/ou membros, entendemos que houve desistência e o status do projeto passa a ser *desativado*, e sinalizamos isso no canal de Weekly.
 
 No caso de ser atingido o status de *desativado*, o cargo do projeto e canais criados são mantidos, porém com acesso limitado, e nesse cenário:
-- Para reativar um projeto é necessário entrar em contato com um **@Guardian** em até duas semanas após aviso ser deixado no canal de Weekly.
+- Para reativar um projeto é necessário entrar em contato com um **@Guardian** em até duas semanas após aviso ser deixado no canal de Weekly;
 - Caso um projeto desativado não entre em contato nesse prazo, prosseguimos com a exclusão do projeto do SouJunior Labs, encerrando assim o vínculo entre as partes.
 
 [🔙 Voltar](https://github.com/SouJunior-Lab/project-list/wiki/Projetos) | [🏠 Home](https://github.com/SouJunior-Lab/project-list/wiki)
