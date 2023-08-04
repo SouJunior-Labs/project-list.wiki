@@ -1,7 +1,7 @@
 ![banner-sjl](https://github.com/SouJunior-Lab/project-list/assets/22007659/b6e99f39-3fbf-48e4-bbd4-a03880b1e77f)
 
 ## Redes Sociais
-Você pode divulgar as vagas no LinkedIn e outras redes sociais, podendo mencionar o SouJunior Lab para ajudarmos no engajamento.
+Você pode divulgar as vagas no LinkedIn e outras redes sociais, podendo mencionar o SouJunior Labs para ajudarmos no engajamento.
 
 ## Discord SouJunior Labs
 Você pode usar nosso fórum de [🧲┃recrutamento](https://github.com/SouJunior-Lab/project-list/wiki/%F0%9F%A7%B2%E2%94%83recrutamento).
