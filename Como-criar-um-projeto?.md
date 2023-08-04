@@ -7,14 +7,14 @@
 4. O objetivo do projeto precisa ser claro e possível de ser executado, nada de construir foguetes imaginários.
 
 ## Registro
-Para registrar seu projeto no SouJunior Lab, é necessário preencher todos os campos de forma detalhada [deste formulário](https://forms.gle/9CwYZ3PNQ4hNPBR5A).
+Para registrar seu projeto no SouJunior Labs, é necessário preencher todos os campos de forma detalhada [deste formulário](https://forms.gle/9CwYZ3PNQ4hNPBR5A).
 
 ## Recrutamento
 É possível usar o fórum [🧲┃recrutamento](https://github.com/SouJunior-Labs/project-list/wiki/%F0%9F%A7%B2%E2%94%83recrutamento) para recrutar membros para o projeto.
 
 ## Listando o projeto
 Encontrado os membros, é necessário enviar o projeto para a [lista de projetos ativos no GitHub](https://github.com/SouJunior-Labs/project-list) através de fork e Pull Request.  
-Caso não tenha conhecimento sobre como fazer isso, procure alguém com o cargo **@Projects Guardian**.
+Caso não tenha conhecimento sobre como fazer isso, procure alguém com o cargo **@Guardian**.
 
 ## Validação
 É validado se o projeto, no momento de sua criação:
