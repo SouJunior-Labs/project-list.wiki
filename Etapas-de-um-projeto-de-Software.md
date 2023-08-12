@@ -33,6 +33,7 @@ O Agile Coach e o Agile Master garantem uma entrega eficiente e alinhada aos obj
 A equipe de desenvolvimento faz a manutenção do software, corrigindo problemas e implementando melhorias.  
 O Scrum Master, Agile Coach e Agile Master orientam a equipe na aplicação contínua das práticas ágeis e na busca pela excelência do produto.
 
-Essas etapas do desenvolvimento de software são flexíveis e podem se adaptar a diferentes metodologias, projetos e equipes. Cada função desempenha um papel importante no processo, contribuindo para a criação de um software de qualidade, centrado no usuário e entregue de forma eficiente.
+Essas etapas do desenvolvimento de software são flexíveis e podem se adaptar a diferentes metodologias, projetos e equipes.  
+Cada função desempenha um papel importante no processo, contribuindo para a criação de um software de qualidade, centrado no usuário e entregue de forma eficiente.
 
 [🔙 Voltar](https://github.com/SouJunior-Lab/project-list/wiki/Projetos) | [🏠 Home](https://github.com/SouJunior-Lab/project-list/wiki)
