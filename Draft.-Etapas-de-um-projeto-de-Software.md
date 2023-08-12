@@ -2,7 +2,8 @@
 
 # As etapas de um projeto de software
 
-Ter uma visão de como funcionam as etapas de um projeto de software é essencial caso se queira desenvolver um projeto em conjunto.  Entretanto, as etapas de um projeto de software podem variar dependendo do método de desenvolvimento utilizado e das necessidades específicas do projeto. 
+Ter uma visão de como funcionam as etapas de um projeto de software é essencial caso se queira desenvolver um projeto em conjunto.  
+Entretanto, as etapas de um projeto de software podem variar dependendo do método de desenvolvimento utilizado e das necessidades específicas do projeto. 
 
 ## De maneira geral, podemos descrever as seguintes etapas:
 
