@@ -35,9 +35,4 @@ O Scrum Master, Agile Coach e Agile Master orientam a equipe na aplicação cont
 
 Essas etapas do desenvolvimento de software são flexíveis e podem se adaptar a diferentes metodologias, projetos e equipes. Cada função desempenha um papel importante no processo, contribuindo para a criação de um software de qualidade, centrado no usuário e entregue de forma eficiente.
 
-#### Veja também:
-- [Home](https://github.com/SouJunior-Lab/project-list/wiki)
-- [Projetos](https://github.com/SouJunior-Lab/project-list/wiki/Projetos)
-- [Papéis de cada área](https://github.com/SouJunior-Lab/project-list/wiki/Draft.-Descrevendo-os-pap%C3%A9is-de-cada-uma-das-%C3%A1reas-presentes-durante-um-projeto-de-software.)
-- [Como listar os membros do projeto](https://github.com/SouJunior-Lab/project-list/wiki/07.-Como-listar-os-membros-do-projeto%3F)
-- [Como participar de um projeto](https://github.com/SouJunior-Lab/project-list/wiki/06.-Como-participar-de-um-projeto%3F)
+[🔙 Voltar](https://github.com/SouJunior-Lab/project-list/wiki/Projetos) | [🏠 Home](https://github.com/SouJunior-Lab/project-list/wiki)
