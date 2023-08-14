@@ -11,8 +11,8 @@ Para o melhor convívio entre os membros da comunidade, você deve estar de acor
 6. Caso tenha alguma denúncia, chame um **@Moderator** no privado, enviado vídeo/imagens do ocorrido;
 7. Não fique marcando cargos ou pessoas desnecessariamente.
 
-**Inflações leves serão punidas com silenciamento no servidor e recorrência acarreta o banimento.**  
-**Inflações graves acarretam em ban imediato, sem perdão.**  
+**Infrações leves serão punidas com silenciamento no servidor e recorrência acarreta o banimento.**  
+**Infrações graves acarretam em ban imediato, sem perdão.**  
 **Uma vez banido não existe retorno.**
 
 
