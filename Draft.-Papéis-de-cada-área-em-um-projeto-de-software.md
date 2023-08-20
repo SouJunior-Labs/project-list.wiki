@@ -66,9 +66,4 @@ A função de QA (Quality Assurance) é garantir a qualidade do software ou prod
 
 ### UX Writing
 
-
-
-
-
-
-
+[🔙 Voltar](https://github.com/SouJunior-Labs/project-list/wiki/Projetos) | [🏠 Home](https://github.com/SouJunior-Labs/project-list/wiki)
