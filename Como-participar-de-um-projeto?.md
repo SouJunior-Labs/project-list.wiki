@@ -8,7 +8,7 @@ Também é possível abordar o Founder do projeto no privado e negociar sua entr
 Você encontra a lista de projetos e seus Founders [nesse link](https://github.com/SouJunior-Lab/project-list).
 
 ## Estamos contigo
-Se você sofreu algum tipo de preconceito procure alguém com o cargo **@Projects Guardian** ou **@ADM**.
+Se você sofreu algum tipo de preconceito procure alguém com o cargo **@Guardian** ou **@ADM**.
 
 ## O que recomendamos
 Para que projetos existam, alguém tem que criar.  
