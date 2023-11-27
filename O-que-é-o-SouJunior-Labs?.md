@@ -1,7 +1,7 @@
 ![banner-sjl](https://github.com/SouJunior-Lab/project-list/assets/22007659/b6e99f39-3fbf-48e4-bbd4-a03880b1e77f)
 
 # SouJunior Labs
-Link de acesso: https://discord.gg/soujunior-community-759176734460346423  
+Link de acesso: https://bit.ly/soujunior-labs 
 LinkedIn: https://www.linkedin.com/company/soujunior-labs
 
 ## Por que mais um servidor de tecnologia no Discord? 
