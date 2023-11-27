@@ -42,6 +42,6 @@ A Staff do SouJunior Labs é composta por 2 cargos diferentes, sendo eles *Guard
 
 ## Tem interesse?
 
-* Chame o *Dan* no Discord do SouJunior Labs.
+* Chame um *Administrador* no Discord do SouJunior Labs.
 
 [🔙 Voltar](https://github.com/SouJunior-Lab/project-list/wiki/Discord) | [🏠 Home](https://github.com/SouJunior-Lab/project-list/wiki)
