@@ -39,8 +39,7 @@ Quanto maior o stage do projeto, maior a prioridade do projeto para divulgação
 ## Como visualizar o stage atual do projeto?
 Usamos o padrão abreviado seguido do número do Stage no canal do projeto.  
 Exemplo:  
-`s01-projeto-de-exemplo`  
-O exemplo acima significa que o projeto está no Stage 01.
+Dentro do canal de Weeklys, os projetos possuem posts, onde seu Stage pode ser identificado por TAGS, facilitando sua identificação e sua filtragem.
 
 ## Como evoluir o stage do projeto?
 
