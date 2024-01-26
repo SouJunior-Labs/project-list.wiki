@@ -10,6 +10,7 @@
 - [Como recrutar para o meu projeto](https://github.com/SouJunior-Lab/project-list/wiki/Como-recrutar-para-o-meu-projeto%3F)
 - [Como ter sucesso no projeto](https://github.com/SouJunior-Lab/project-list/wiki/Como-ter-sucesso-no-projeto%3F)
 - [Etapas de um projeto de software](https://github.com/SouJunior-Labs/project-list/wiki/Etapas-de-um-projeto-de-Software)
+- [Papéis de cada área em um projeto de software](https://github.com/SouJunior-Labs/project-list/wiki/Papéis-de-cada-área-em-um-projeto-de-software)
 - [Progresso dos projetos](https://github.com/SouJunior-Lab/project-list/wiki/Progresso-dos-projetos)
 
 [🏠 Home](https://github.com/SouJunior-Lab/project-list/wiki)
