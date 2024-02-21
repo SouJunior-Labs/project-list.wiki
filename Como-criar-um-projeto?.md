@@ -21,7 +21,7 @@ Caso não tenha conhecimento sobre como fazer isso, procure alguém com o cargo 
 1. Cumpre todas as [regras dos projetos](#Regras-dos-projetos);
 2. Possui pelo menos 2 pessoas de Agile na equipe;
 3. Possui pelo menos 2 pessoas de Product na equipe;
-4. Possui pelo menos 2 pessoas de UX na equipe;
+4. Possui pelo menos 2 pessoas de UX/UI na equipe;
 5. Todos os membros compartilham uma disponibilidade de horário;
 6. Nenhum dos membros está em mais de 2 projetos simultâneos, sendo contabilizado o projeto que está sendo validado.
 
