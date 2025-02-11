@@ -7,6 +7,6 @@
 - [🧑‍ Como participar como mentor](https://github.com/SouJunior-Lab/project-list/wiki/Como-participar-como-mentor)
 - [📅 Como solicitar uma mentoria](https://github.com/SouJunior-Lab/project-list/wiki/Como-solicitar-uma-mentoria)
 - [🛠️ Como funciona uma mentoria](https://github.com/SouJunior-Lab/project-list/wiki/Como-funciona-uma-mentoria)
-- [📑 Fórum de relatórios de mentoria](https://github.com/SouJunior-Lab/project-list/wiki/Forum-de-relatorios-de-mentorias)
+- [📑 Fórum de relatórios de mentoria](https://github.com/SouJunior-Lab/project-list/wiki/Forum-de-relatorios-de-mentoria)
 
 [🏠 Home](https://github.com/SouJunior-Lab/project-list/wiki)
