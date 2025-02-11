@@ -50,7 +50,7 @@ A profissão "Infrastructure as Code" (IaC), traduzida para o português como "I
 O Site Reliability Engineer (SRE), traduzido como Engenheiro de Confiabilidade de Site, é um profissional de tecnologia que desempenha um papel fundamental na garantia da confiabilidade, desempenho e escalabilidade de sistemas e serviços online. A profissão de SRE é uma abordagem que combina conhecimentos de engenharia de software com operações de infraestrutura, com o objetivo de criar e manter sistemas altamente disponíveis e resilientes.
 
 ## Product
-no campo da tecnologia está relacionada à gestão e desenvolvimento de produtos digitais, como aplicativos, software, plataformas online e outros produtos tecnológicos. 
+no campo da tecnologia está relacionada à gestão e desenvolvimento de produtos digitais, como aplicativos, software, plataformas online e outros produtos tecnológicos.
 
 ### Business Analyst
 É alguém que atua como intermediário entre as equipes de negócios e de tecnologia dentro de uma organização. Sua principal responsabilidade é entender as necessidades e objetivos das áreas de negócios e traduzi-las em requisitos funcionais e técnicos que possam ser compreendidos pelos desenvolvedores e outros membros da equipe de TI.

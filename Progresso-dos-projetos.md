@@ -12,7 +12,7 @@ Nessa categoria, existe o canal de exemplo **📆-exemplo-weekly** que exemplifi
 - Mudança de Stage, caso exista, seguido do link que comprova que um novo requisito foi alcançado;
 - Andamento de cada área do projeto, de forma resumida.
 
-**Observação: O envio deve ser realizado por um único membro do projeto**.  
+**Observação: O envio deve ser realizado por um único membro do projeto**.
 
 Quando um projeto não envia atualizações no formato de Weekly, entendemos que:
 - Se faz mais de 7 dias desde a última atualização, os membros da Staff com o cargo **@Guardian** podem procurar Founder e/ou membros do projeto para entender a situação, salvo nos casos de na atualização anterior ter sido avisado dessa ausência;
