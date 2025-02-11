@@ -3,7 +3,7 @@
 ## Discord
 - [Como entrar na Staff do Labs](https://github.com/SouJunior-Labs/project-list/wiki/Como%E2%80%90entrar%E2%80%90na%E2%80%90staff%E2%80%90do%E2%80%90labs)
 - [Eventos](https://github.com/SouJunior-Lab/project-list/wiki/Eventos)
-- [Fóruns](https://github.com/SouJunior-Lab/project-list/wiki/F%C3%B3runs)
+- [Fóruns](https://github.com/SouJunior-Labs/project-list/wiki/Foruns)
 - [Regras](https://github.com/SouJunior-Lab/project-list/wiki/Regras-Discord)
 
 
